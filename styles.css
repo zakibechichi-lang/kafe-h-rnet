@@ -1,0 +1,489 @@
+/* ===== Grund ===== */
+:root {
+  --bakgrund: #FBF7F2;
+  --text: #2B2118;
+  --accent: #B5502B;
+  --accent-mork: #8F3E20;
+  --gron: #5E7F5A;
+  --ljus-ruta: #F1E8DC;
+  --kort-bakgrund: #FFFFFF;
+  --kort-ram: #E6DCCF;
+  --fel: #C0392B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bakgrund);
+  color: var(--text);
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== Knappar ===== */
+.btn {
+  display: inline-block;
+  background-color: var(--accent);
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--accent-mork);
+}
+
+/* ===== Sidhuvud ===== */
+.site-header {
+  background-color: var(--kort-bakgrund);
+  border-bottom: 1px solid var(--kort-ram);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.menu-toggle {
+  background: none;
+  border: 1px solid var(--kort-ram);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 24px;
+}
+
+.main-nav a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+  color: var(--accent);
+}
+
+.main-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ===== Hero ===== */
+.hero {
+  padding: 48px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text,
+.hero-image {
+  flex: 1 1 0;
+}
+
+.hero-text p {
+  margin-bottom: 24px;
+}
+
+.hero-image img {
+  border-radius: 12px;
+}
+
+/* ===== Veckans favoriter ===== */
+.favourites {
+  padding: 40px 0;
+}
+
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.card {
+  flex: 1 1 260px;
+  background-color: var(--kort-bakgrund);
+  border: 1px solid var(--kort-ram);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.card img {
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+}
+
+.card p {
+  margin: 0 0 8px;
+}
+
+.price {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* ===== Öppet just nu ===== */
+.now-open {
+  padding: 24px 0 56px;
+}
+
+.info-box {
+  background-color: var(--ljus-ruta);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.hours {
+  margin: 0 0 16px;
+}
+
+.hours dt {
+  font-weight: bold;
+  float: left;
+  width: 200px;
+  clear: left;
+}
+
+.hours dd {
+  margin: 0 0 4px;
+}
+
+/* ===== Rubrik + intro på undersidor ===== */
+.page-intro {
+  padding: 48px 0 16px;
+}
+
+/* ===== Meny ===== */
+.menu-section {
+  padding-bottom: 56px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.filter-btn {
+  background-color: var(--kort-bakgrund);
+  border: 1px solid var(--kort-ram);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn:focus {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.filter-btn.is-active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+
+.menu-group {
+  margin-bottom: 40px;
+}
+
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "dish price"
+    "desc desc";
+  gap: 4px 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--kort-ram);
+}
+
+.dish {
+  grid-area: dish;
+  font-weight: bold;
+}
+
+.menu-list .price {
+  grid-area: price;
+}
+
+.desc {
+  grid-area: desc;
+  font-size: 0.9rem;
+  color: #6B5D4F;
+}
+
+.tag {
+  display: inline-block;
+  background-color: var(--gron);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  font-weight: normal;
+  text-transform: lowercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* ===== Boka bord ===== */
+.booking-section {
+  padding-bottom: 56px;
+}
+
+.booking-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.booking-form-wrap {
+  flex: 2 1 0;
+}
+
+.good-to-know {
+  flex: 1 1 0;
+  background-color: var(--ljus-ruta);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.good-to-know h2 {
+  margin-top: 0;
+}
+
+.good-to-know ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.field {
+  margin-bottom: 20px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--kort-ram);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: var(--kort-bakgrund);
+  color: var(--text);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.field input.has-error,
+.field select.has-error {
+  border: 2px solid var(--fel);
+}
+
+.error-message {
+  color: var(--fel);
+  font-size: 0.9rem;
+  margin: 6px 0 0;
+}
+
+.confirmation {
+  background-color: var(--gron);
+  color: #FFFFFF;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.confirmation p {
+  margin: 0;
+}
+
+/* ===== Sidfot ===== */
+.site-footer {
+  background-color: var(--kort-bakgrund);
+  border-top: 1px solid var(--kort-ram);
+  padding-top: 40px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.footer-col {
+  flex: 1 1 220px;
+}
+
+.footer-col h2 {
+  font-size: 1.1rem;
+  margin-top: 0;
+}
+
+.footer-col p {
+  margin: 0;
+}
+
+.copyright {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6B5D4F;
+  margin: 32px 0 0;
+  padding: 16px 24px 24px;
+}
+
+/* ===== Mobil ===== */
+@media (max-width: 699px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    flex-basis: 100%;
+  }
+
+  .main-nav.is-open {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 0;
+    padding-top: 16px;
+  }
+
+  .main-nav li {
+    border-top: 1px solid var(--kort-ram);
+  }
+
+  .main-nav a {
+    display: block;
+    padding: 12px 0;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+  }
+
+  .hero-text {
+    order: 1;
+  }
+
+  .hero-image {
+    order: 2;
+  }
+
+  .booking-layout {
+    flex-direction: column;
+  }
+
+  .hours dt {
+    float: none;
+    width: auto;
+  }
+}
+
+@media (min-width: 700px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  .main-nav {
+    display: block;
+  }
+}

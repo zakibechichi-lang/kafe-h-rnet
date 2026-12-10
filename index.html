@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kafé Hörnet – Fika som på farmors tid</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Kafé Hörnet</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">
+        Meny ☰
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Huvudmeny">
+        <ul>
+          <li><a href="index.html" aria-current="page">Start</a></li>
+          <li><a href="menu.html">Meny</a></li>
+          <li><a href="booking.html">Boka bord</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Fika som på farmors tid</h1>
+          <p>Välkommen till Kafé Hörnet. Här bakas allt på plats, kaffet bryggs med tålamod och det finns alltid en ledig stol vid fönstret.</p>
+          <a class="btn" href="booking.html">Boka bord</a>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero.svg" alt="Interiör av Kafé Hörnet med träbord och fönsterbord" width="1280" height="960">
+        </div>
+      </div>
+    </section>
+
+    <section class="favourites">
+      <div class="container">
+        <h2>Veckans favoriter</h2>
+        <div class="card-row">
+
+          <article class="card">
+            <img src="images/cinnamon-bun.svg" alt="Nygräddad kanelbulle på ett fat" width="600" height="400">
+            <h3>Kanelbulle</h3>
+            <p>Nygräddad varje morgon med kardemumma i degen.</p>
+            <p class="price">35 kr</p>
+          </article>
+
+          <article class="card">
+            <img src="images/latte.svg" alt="Latte i en hög glasformad kopp" width="600" height="400">
+            <h3>Latte</h3>
+            <p>Silkeslen mjölk på ett krämigt espressobaserat kaffe.</p>
+            <p class="price">45 kr</p>
+          </article>
+
+          <article class="card">
+            <img src="images/soup.svg" alt="Skål med dagens soppa och bröd vid sidan" width="600" height="400">
+            <h3>Dagens soppa</h3>
+            <p>Serveras med hembakat bröd och en klick smör.</p>
+            <p class="price">95 kr</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="now-open">
+      <div class="container">
+        <div class="info-box">
+          <h2>Öppet just nu</h2>
+          <dl class="hours">
+            <dt>Måndag–fredag</dt>
+            <dd>08:00–18:00</dd>
+            <dt>Lördag</dt>
+            <dd>09:00–16:00</dd>
+            <dt>Söndag</dt>
+            <dd>10:00–15:00</dd>
+          </dl>
+          <p class="address">Storgatan 12, 123 45 Stockholm</p>
+          <p><a href="menu.html">Se hela menyn</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-col">
+        <h2>Hitta hit</h2>
+        <p>Storgatan 12<br>123 45 Stockholm</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Öppettider</h2>
+        <p>Mån–fre 08:00–18:00<br>Lör 09:00–16:00<br>Sön 10:00–15:00</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Kontakt</h2>
+        <p><a href="mailto:hej@kafehornet.se">hej@kafehornet.se</a><br>
+        <a href="tel:+46812345678">08-123 456 78</a></p>
+      </div>
+
+    </div>
+    <p class="copyright">© Kafé Hörnet 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

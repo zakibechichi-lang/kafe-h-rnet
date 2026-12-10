@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 960" width="1280" height="960" role="img" aria-label="Hero platshållarbild">
+  <rect width="1280" height="960" fill="#F1E8DC"/>
+  <rect x="57" y="57" width="1166" height="846" fill="none" stroke="#B5502B" stroke-width="4" stroke-dasharray="14 10" rx="16"/>
+  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
+        font-family="Georgia, serif" font-size="86" fill="#B5502B">Hero</text>
+</svg>

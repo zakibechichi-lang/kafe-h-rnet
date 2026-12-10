@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meny – Kafé Hörnet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Kafé Hörnet</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">
+        Meny ☰
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Huvudmeny">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="menu.html" aria-current="page">Meny</a></li>
+          <li><a href="booking.html">Boka bord</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-intro">
+      <div class="container">
+        <h1>Meny</h1>
+        <p>Allt vi serverar bakas och bryggs på plats, varje dag.</p>
+      </div>
+    </section>
+
+    <section class="menu-section">
+      <div class="container">
+
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn is-active" data-filter="alla">Alla</button>
+          <button class="filter-btn" data-filter="kaffe">Kaffe</button>
+          <button class="filter-btn" data-filter="bakat">Bakat</button>
+          <button class="filter-btn" data-filter="lunch">Lunch</button>
+        </div>
+
+        <div class="menu-group" data-category="kaffe">
+          <h2>Kaffe</h2>
+          <ul class="menu-list">
+            <li>
+              <span class="dish">Bryggkaffe</span>
+              <span class="price">32 kr</span>
+              <span class="desc">Dagens mörkrostade blandning, påtår ingår.</span>
+            </li>
+            <li>
+              <span class="dish">Latte</span>
+              <span class="price">45 kr</span>
+              <span class="desc">Espresso med ångad mjölk och ett tunt lager skum.</span>
+            </li>
+            <li>
+              <span class="dish">Cappuccino</span>
+              <span class="price">42 kr</span>
+              <span class="desc">Lika delar espresso, mjölk och skum.</span>
+            </li>
+            <li>
+              <span class="dish">Havrelatte <span class="tag">vegansk</span></span>
+              <span class="price">48 kr</span>
+              <span class="desc">Samma latte, men på havredryck istället för mjölk.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group" data-category="bakat">
+          <h2>Bakat</h2>
+          <ul class="menu-list">
+            <li>
+              <span class="dish">Kanelbulle</span>
+              <span class="price">35 kr</span>
+              <span class="desc">Nygräddad varje morgon med kardemumma i degen.</span>
+            </li>
+            <li>
+              <span class="dish">Kardemummabulle</span>
+              <span class="price">35 kr</span>
+              <span class="desc">Rikligt med kardemumma, lätt sötad.</span>
+            </li>
+            <li>
+              <span class="dish">Chokladboll <span class="tag">vegansk</span></span>
+              <span class="price">25 kr</span>
+              <span class="desc">Havregryn, kakao och kokos, utan animaliska produkter.</span>
+            </li>
+            <li>
+              <span class="dish">Rulltårta</span>
+              <span class="price">38 kr</span>
+              <span class="desc">Klassisk rulltårta med hemgjord sylt.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group" data-category="lunch">
+          <h2>Lunch</h2>
+          <ul class="menu-list">
+            <li>
+              <span class="dish">Dagens soppa <span class="tag">vegansk</span></span>
+              <span class="price">95 kr</span>
+              <span class="desc">Serveras med hembakat bröd och en klick smör.</span>
+            </li>
+            <li>
+              <span class="dish">Smörgås med ost och tomat</span>
+              <span class="price">79 kr</span>
+              <span class="desc">På surdegsbröd med säsongens tomater.</span>
+            </li>
+            <li>
+              <span class="dish">Paj med sallad</span>
+              <span class="price">105 kr</span>
+              <span class="desc">Dagens paj, alltid med en fräsch sallad vid sidan.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-col">
+        <h2>Hitta hit</h2>
+        <p>Storgatan 12<br>123 45 Stockholm</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Öppettider</h2>
+        <p>Mån–fre 08:00–18:00<br>Lör 09:00–16:00<br>Sön 10:00–15:00</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Kontakt</h2>
+        <p><a href="mailto:hej@kafehornet.se">hej@kafehornet.se</a><br>
+        <a href="tel:+46812345678">08-123 456 78</a></p>
+      </div>
+
+    </div>
+    <p class="copyright">© Kafé Hörnet 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

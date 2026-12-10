@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boka bord – Kafé Hörnet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Kafé Hörnet</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">
+        Meny ☰
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Huvudmeny">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="menu.html">Meny</a></li>
+          <li><a href="booking.html" aria-current="page">Boka bord</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-intro">
+      <div class="container">
+        <h1>Boka bord</h1>
+        <p>Fyll i dina uppgifter nedan. Bokningen bekräftas via e-post.</p>
+      </div>
+    </section>
+
+    <section class="booking-section">
+      <div class="container booking-layout">
+
+        <div class="booking-form-wrap">
+          <form id="bookingForm" novalidate>
+
+            <div class="field">
+              <label for="name">Namn</label>
+              <input type="text" id="name" name="name" required>
+              <p class="error-message" id="nameError"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">E-post</label>
+              <input type="email" id="email" name="email" required>
+              <p class="error-message" id="emailError"></p>
+            </div>
+
+            <div class="field">
+              <label for="date">Datum</label>
+              <input type="date" id="date" name="date" required>
+              <p class="error-message" id="dateError"></p>
+            </div>
+
+            <div class="field">
+              <label for="time">Tid</label>
+              <select id="time" name="time" required>
+                <option value="">Välj tid</option>
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+              </select>
+              <p class="error-message" id="timeError"></p>
+            </div>
+
+            <div class="field">
+              <label for="people">Antal personer</label>
+              <input type="number" id="people" name="people" min="1" max="8" required>
+              <p class="error-message" id="peopleError"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Meddelande (frivilligt)</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+
+            <button class="btn" type="submit">Skicka bokning</button>
+          </form>
+
+          <div class="confirmation" id="confirmation" hidden>
+            <p id="confirmationText"></p>
+          </div>
+        </div>
+
+        <aside class="good-to-know">
+          <h2>Bra att veta</h2>
+          <ul>
+            <li>Bokningar gäller i 90 minuter från din valda tid.</li>
+            <li>Vi håller bordet i 15 minuter efter utsatt tid.</li>
+            <li>Är ni fler än 8 personer, ring oss på 08-123 456 78.</li>
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-col">
+        <h2>Hitta hit</h2>
+        <p>Storgatan 12<br>123 45 Stockholm</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Öppettider</h2>
+        <p>Mån–fre 08:00–18:00<br>Lör 09:00–16:00<br>Sön 10:00–15:00</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Kontakt</h2>
+        <p><a href="mailto:hej@kafehornet.se">hej@kafehornet.se</a><br>
+        <a href="tel:+46812345678">08-123 456 78</a></p>
+      </div>
+
+    </div>
+    <p class="copyright">© Kafé Hörnet 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
